@@ -247,7 +247,7 @@ export default function Home() {
           <b>DataLoom</b>
           <em>AI</em>
         </div>
-        <button className="workspace">
+        <button className="workspace-switcher">
           <span>PS</span>
           <div>
             <b>Priya’s workspace</b>
@@ -353,7 +353,7 @@ export default function Home() {
             Transforms <span>2</span>
           </button>
         </div>
-        <div className="workspace">
+        <div className="content-shell">
           {view === "overview" && (
             <section className="overview">
               <div className="metrics">
