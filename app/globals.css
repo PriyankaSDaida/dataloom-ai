@@ -516,8 +516,9 @@ button {
 }
 .donut {
   margin: 20px 0 0 25px;
-  width: 105px;
-  height: 105px;
+  width: 112px;
+  height: 112px;
+  position: relative;
   border-radius: 50%;
   background: conic-gradient(
     var(--teal) 0 34%,
@@ -530,23 +531,30 @@ button {
 }
 .donut:before {
   content: "";
-  width: 62px;
-  height: 62px;
+  width: 68px;
+  height: 68px;
   border-radius: 50%;
   background: white;
 }
 .donut > div {
   position: absolute;
-  left: 52px;
-  top: 103px;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
   text-align: center;
 }
 .donut b {
   display: block;
-  font-size: 14px;
+  font-size: 18px;
+  line-height: 1;
 }
 .donut small {
-  font-size: 6px;
+  margin-top: 5px;
+  font-size: 7px;
+  letter-spacing: 0.04em;
   color: var(--muted);
 }
 .category-card ul {
